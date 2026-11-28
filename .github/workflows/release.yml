@@ -72,7 +72,7 @@ jobs:
         run: cargo publish --locked --registry staging
         env:
           CARGO_REGISTRIES_STAGING_INDEX: sparse+https://index.staging.crates.io/
-          CARGO_REGISTRY_TOKEN: ${{ steps.auth.outputs.token }}
+          CARGO_REGISTRIES_STAGING_TOKEN: ${{ steps.auth.outputs.token }}
 
   publish-pypi:
     name: Publish (PyPI)
