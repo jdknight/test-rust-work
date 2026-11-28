@@ -28,6 +28,8 @@ jobs:
     permissions:
       contents: write
     steps:
+      - name: Checkout sources
+        uses: actions/checkout@v7
       - name: Acquire release artifacts
         uses: actions/download-artifact@v8
         with:
@@ -36,7 +38,7 @@ jobs:
           path: dist/
 
       - name: Generate checksums
-        working-directory: dist
+        working-directory: dist/
         run: |
           sha256sum *.whl *.tar.gz >SHA256SUMS
           sha512sum *.whl *.tar.gz >SHA512SUMS
