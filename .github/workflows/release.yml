@@ -56,7 +56,7 @@ jobs:
     needs: [draft-release]
     environment:
       name: release
-      url: https://staging.crates.io/crates/test-work-rust/
+      url: https://staging.crates.io/crates/test-rust-work/
     permissions:
       contents: read
       id-token: write
@@ -79,7 +79,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: release
-      url: https://test.pypi.org/project/test-work-rust/
+      url: https://test.pypi.org/project/test-rust-work/
     needs: [draft-release]
     permissions:
       attestations: write

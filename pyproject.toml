@@ -5,6 +5,8 @@ build-backend = "maturin"
 [project]
 name = "test-rust-work"
 requires-python = ">=3.7"
+readme = 'README.md'
+license = 'BSD-2-Clause'
 classifiers = [
     "Programming Language :: Rust",
 ]
@@ -12,6 +14,11 @@ dynamic = [
     "description",
     "version",
 ]
+
+[project.urls]
+Homepage = 'https://github.com/jdknight/test-rust-work'
+Download = 'https://test.pypi.org/project/test-rust-work/'
+Source = 'https://github.com/jdknight/test-rust-work'
 
 [tool.maturin]
 bindings = "bin"

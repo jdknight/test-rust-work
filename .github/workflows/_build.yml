@@ -44,6 +44,7 @@ jobs:
         with:
           name: wheels-${{ matrix.dist }}-${{ matrix.target }}
           path: dist/
+          retention-days: 10
 
   sdist:
     name: Source Distribution
@@ -61,3 +62,4 @@ jobs:
         with:
           name: wheels-sdist
           path: dist/
+          retention-days: 10
