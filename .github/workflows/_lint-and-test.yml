@@ -20,6 +20,6 @@ jobs:
       - name: Test
         run: cargo test
       - name: Verify ready-publish state
-        run: |
-          cargo publish --dry-run
-          cargo package --list
+        run: cargo publish --dry-run
+      - name: Output contents to be packaged
+        run: cargo package --list

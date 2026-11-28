@@ -46,6 +46,7 @@ jobs:
           path: dist/
 
   sdist:
+    name: Source Distribution
     runs-on: ubuntu-latest
     steps:
       - name: Checkout sources
